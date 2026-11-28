@@ -180,19 +180,26 @@ button:focus-visible,
 .nav__cta::after { content: "→"; }
 .nav__cta:hover { background: var(--accent-dark); }
 
-/* CSS-only hamburger: hidden checkbox toggles a sibling-controlled panel.
-   Desktop default: checkbox + label are hidden, .nav__links is the
-   horizontal menu. */
-.nav__toggle {
-  position: absolute;
-  width: 1px; height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
+/* Hamburger: a hidden checkbox stores open/closed and the sibling selectors
+   below show the panel, so the menu works without JavaScript.
+   /assets/js/nav.js then makes the label the real control (role="button",
+   aria-expanded, Escape and outside-tap close).
+   Desktop default: checkbox + label are removed (display:none keeps the
+   checkbox out of the Tab order), .nav__links is the horizontal menu.
+   Breakpoint 960px: below ~944px the full row (logo + 5 links + CTA)
+   no longer fits and the CTA wraps onto two lines. */
+.nav__toggle { display: none; }
 .nav__hamburger { display: none; }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
+  .nav__toggle {
+    display: block;
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
   /* Layout: logo (left) → spacer → hamburger → CTA. Wraps to a new row
      when the panel opens so the menu lives below the header bar. */
   .nav {
@@ -223,7 +230,8 @@ button:focus-visible,
     transition: transform 220ms ease, opacity 180ms ease;
     transform-origin: center;
   }
-  .nav__toggle:focus-visible + .nav__hamburger {
+  .nav__toggle:focus-visible + .nav__hamburger,
+  .nav__hamburger:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
     border-radius: 4px;
