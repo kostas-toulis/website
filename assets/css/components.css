@@ -937,6 +937,26 @@
   font-style: italic;
   color: var(--accent-dark);
 }
+.svc-row__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
+  margin: var(--sp-3) 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+.svc-row__links a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 150ms;
+}
+.svc-row__links a:hover,
+.svc-row__links a:focus-visible {
+  border-bottom-color: var(--accent);
+}
 
 /* Editorial figure block — sits at the end of a pillar section to provide
    one visual moment of evidence (e.g. the one-stop ultrasound shot).
@@ -1402,10 +1422,14 @@
   color: var(--ink);
 }
 .faq__see {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
   margin: var(--sp-4) 0 0;
   font-family: var(--font-mono);
   font-size: 12px;
   letter-spacing: 0.04em;
+  line-height: 1.5;
 }
 .faq__see a {
   color: var(--accent);
@@ -1413,7 +1437,8 @@
   border-bottom: 1px solid transparent;
   transition: border-color 150ms;
 }
-.faq__see a:hover {
+.faq__see a:hover,
+.faq__see a:focus-visible {
   border-bottom-color: var(--accent);
 }
 
