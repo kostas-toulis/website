@@ -22,11 +22,93 @@
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
 
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-500-greek.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-400-greek.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-greek.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-greek.woff2" crossorigin />
   <link rel="stylesheet" href="/assets/css/site.min.css" />
   <script src="/assets/js/nav.js" defer></script>
   <style>body { background: var(--bg-editor); }</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "url": "https://www.toulis.gr/services/",
+        "name": "Υπηρεσίες ενδοκρινολόγου στη Θεσσαλονίκη · Dr. Τουλής",
+        "description": "Πλήρης κατάλογος ενδοκρινολογικών υπηρεσιών — θυρεοειδής (one-stop U/S & FNA), σακχαρώδης διαβήτης, οστά, υπόφυση, επινεφρίδια, αναπαραγωγή και μεταβολισμός.",
+        "inLanguage": "el",
+        "breadcrumb": {
+          "@id": "https://www.toulis.gr/services/#breadcrumb"
+        },
+        "specialty": "https://schema.org/Endocrine",
+        "medicalAudience": {
+          "@type": "MedicalAudience",
+          "audienceType": "Patient"
+        },
+        "about": {
+          "@id": "https://www.toulis.gr/#practice"
+        },
+        "publisher": {
+          "@id": "https://www.toulis.gr/#practice"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "Πυλώνες ενδοκρινολογικής εξειδίκευσης",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Θυρεοειδής (one-stop U/S & FNA)",
+              "url": "https://www.toulis.gr/services/#thyroid"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Διαβήτης, Παχυσαρκία & Μεταβολισμός",
+              "url": "https://www.toulis.gr/services/#diabetes"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Γυναίκα, Άνδρας, Αναπαραγωγή, Φύλο",
+              "url": "https://www.toulis.gr/services/#reproductive"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Οστά, υπόφυση, επινεφρίδια, ανάπτυξη",
+              "url": "https://www.toulis.gr/services/#bones-pituitary"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "MedicalOrganization",
+        "@id": "https://www.toulis.gr/#practice",
+        "name": "Dr. Κωνσταντίνος Α. Τουλής",
+        "url": "https://www.toulis.gr/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toulis.gr/services/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Αρχική",
+            "item": "https://www.toulis.gr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Υπηρεσίες",
+            "item": "https://www.toulis.gr/services/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Μετάβαση στο κύριο περιεχόμενο</a>

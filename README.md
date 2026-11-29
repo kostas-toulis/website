@@ -35,7 +35,7 @@ Static Greek-first website for the private endocrinology & diabetology practice 
 │   │   ├── globals.css                         # reset, typography, nav, footer (source)
 │   │   ├── components.css                      # page & component styles (source)
 │   │   └── site.min.css                        # bundled & minified production stylesheet
-│   ├── fonts/                                  # self-hosted WOFF2 subsets (27 files)
+│   ├── fonts/                                  # self-hosted variable WOFF2 subsets (12 files)
 │   ├── images/                                 # responsive WebP variants, JPEG fallbacks, SVGs, favicons
 │   ├── js/
 │   │   └── nav.js                              # accessible mobile menu enhancement

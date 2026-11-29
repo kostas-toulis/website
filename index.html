@@ -26,12 +26,12 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
 
   <!-- Styles -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-500-greek.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-400-greek.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-greek.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-greek.woff2" crossorigin />
   <link rel="stylesheet" href="/assets/css/site.min.css" />
   <script src="/assets/js/nav.js" defer></script>
 
-  <!-- Practice schema (same @id on /contact/) — tied to Google Business Profile via hasMap/sameAs -->
+  <!-- Practice schema (aligned @id on /contact/) — tied to Google Business Profile via hasMap/sameAs -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,11 +42,52 @@
       "Konstantinos A. Toulis",
       "Dr. Κ.Α. Τουλής - Ενδοκρινολογία"
     ],
-    "medicalSpecialty": [
-      "Endocrine",
-      "Diabetic"
+    "medicalSpecialty": "https://schema.org/Endocrine",
+    "knowsAbout": [
+      "Ενδοκρινολογία",
+      "Σακχαρώδης Διαβήτης",
+      "Μεταβολισμός",
+      "Παθήσεις θυρεοειδούς",
+      "Υπερηχογράφημα θυρεοειδούς",
+      "Παρακέντηση θυρεοειδούς (FNA)",
+      "Οστεοπόρωση",
+      "Σύνδρομο πολυκυστικών ωοθηκών (PCOS)"
     ],
-    "image": "https://www.toulis.gr/assets/images/portrait.jpg",
+    "availableService": [
+      {
+        "@type": "MedicalTest",
+        "name": "Υπερηχογράφημα θυρεοειδούς"
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "Παρακέντηση θυρεοειδούς δια λεπτής βελόνης (FNA)",
+        "url": "https://www.toulis.gr/resources/parakentisi-thyroeidous/"
+      },
+      {
+        "@type": "MedicalTherapy",
+        "name": "Αντιμετώπιση παθήσεων θυρεοειδούς",
+        "url": "https://www.toulis.gr/services/#thyroid"
+      },
+      {
+        "@type": "MedicalTherapy",
+        "name": "Αντιμετώπιση σακχαρώδους διαβήτη & μεταβολικών διαταραχών",
+        "url": "https://www.toulis.gr/services/#diabetes"
+      },
+      {
+        "@type": "MedicalTherapy",
+        "name": "Ενδοκρινολογία αναπαραγωγής & PCOS",
+        "url": "https://www.toulis.gr/services/#reproductive"
+      },
+      {
+        "@type": "MedicalTherapy",
+        "name": "Αντιμετώπιση οστεοπόρωσης & μεταβολικών νοσημάτων οστών",
+        "url": "https://www.toulis.gr/services/#bones-pituitary"
+      }
+    ],
+    "image": [
+      "https://www.toulis.gr/assets/images/portrait.jpg",
+      "https://www.toulis.gr/assets/images/clinic-office.jpg"
+    ],
     "url": "https://www.toulis.gr/",
     "telephone": "+30-2310-222799",
     "email": "info@toulis.gr",
@@ -127,7 +168,8 @@
            src="/assets/images/toulis-atoms-green.svg" alt="" aria-hidden="true"
            width="92" height="92" />
       <img class="hero__flank hero__flank--r hero__flank-legacy"
-           src="/assets/images/logo-circle.png" alt="Endocrine Consulting" width="116" />
+           src="/assets/images/logo-circle.png" alt="" aria-hidden="true"
+           width="240" height="240" />
       <img class="hero__flank-mobile"
            src="/assets/images/toulis-atoms-green.svg" alt="" aria-hidden="true"
            width="64" height="64" />
