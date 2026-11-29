@@ -1,25 +1,29 @@
 /* Mobile menu: progressive enhancement of the CSS-only hamburger.
-   Without this script the hidden checkbox still opens and closes the menu.
-   With it, the label becomes the control screen readers see (a button that
-   reports open/closed), and the menu closes on Escape or a tap outside it. */
+   Without this script the hidden checkbox + label still open and close the
+   menu. With it, the label is swapped for a native <button> (aria-expanded,
+   aria-controls), the checkbox is hidden from focus and the a11y tree while
+   still driving the CSS :checked state, and the menu closes on Escape,
+   outside tap, or resizing back to the desktop layout. */
 (function () {
   var toggle = document.getElementById('nav-toggle');
-  var button = document.querySelector('label[for="nav-toggle"]');
-  if (!toggle || !button) return;
+  var label = document.querySelector('label[for="nav-toggle"]');
+  if (!toggle || !label) return;
   var nav = toggle.closest('.nav') || toggle.parentNode;
   var list = nav.querySelector('.nav__links');
 
+  var button = document.createElement('button');
+  button.type = 'button';
+  button.className = label.className;
+  button.setAttribute('aria-label', 'Μενού πλοήγησης');
+  button.setAttribute('aria-expanded', toggle.checked ? 'true' : 'false');
+  while (label.firstChild) button.appendChild(label.firstChild);
   if (list) {
     if (!list.id) list.id = 'nav-links';
     button.setAttribute('aria-controls', list.id);
   }
-  button.setAttribute('role', 'button');
-  button.setAttribute('tabindex', '0');
-  button.setAttribute('aria-label', toggle.getAttribute('aria-label') || '');
-  button.removeAttribute('aria-hidden');
-  // The checkbox now only stores state: keep it out of focus and the a11y tree.
-  toggle.setAttribute('tabindex', '-1');
-  toggle.setAttribute('aria-hidden', 'true');
+  label.parentNode.replaceChild(button, label);
+  // Keep checkbox strictly as CSS :checked state, out of focus and a11y tree.
+  toggle.hidden = true;
 
   function sync() {
     button.setAttribute('aria-expanded', toggle.checked ? 'true' : 'false');
@@ -31,22 +35,24 @@
     if (returnFocus) button.focus();
   }
 
-  toggle.addEventListener('change', sync);
-  // Clicking a label focuses its checkbox; send that focus to the button.
-  toggle.addEventListener('focus', function () { button.focus(); });
-  button.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      toggle.click();
-    }
+  button.addEventListener('click', function () {
+    toggle.checked = !toggle.checked;
+    sync();
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' || e.key === 'Esc') close(nav.contains(document.activeElement));
+    if (e.key === 'Escape' || e.key === 'Esc') {
+      close(nav.contains(document.activeElement));
+    }
   });
   // pointerdown rather than click: iOS Safari does not send clicks from taps
   // on non-interactive page areas.
   document.addEventListener('pointerdown', function (e) {
     if (toggle.checked && !nav.contains(e.target)) close(false);
   });
-  sync();
+  if (window.matchMedia) {
+    var desktop = window.matchMedia('(min-width: 961px)');
+    var onBreakpoint = function (e) { if (e.matches) close(false); };
+    if (desktop.addEventListener) desktop.addEventListener('change', onBreakpoint);
+    else if (desktop.addListener) desktop.addListener(onBreakpoint);
+  }
 })();
