@@ -20,11 +20,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-500-greek.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-400-greek.woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/fonts.min.css" />
-  <link rel="stylesheet" href="/assets/css/tokens.min.css" />
-  <link rel="stylesheet" href="/assets/css/globals.min.css" />
+  <link rel="stylesheet" href="/assets/css/site.min.css" />
   <script src="/assets/js/nav.js" defer></script>
-  <link rel="stylesheet" href="/assets/css/components.min.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -207,28 +204,55 @@
         </h2>
         <ul class="contact-strip__grid">
           <li class="contact-strip__item">
-            <img src="/assets/images/clinic-storytelling.jpg"
-                 alt="Είσοδος ιατρείου με θέα προς το εξεταστήριο"
-                 width="1200" height="817"
-                 loading="lazy" decoding="async" />
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/images/clinic-storytelling-400.webp 400w,
+                              /assets/images/clinic-storytelling-800.webp 800w,
+                              /assets/images/clinic-storytelling-1200.webp 1200w"
+                      sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 32px), 263px" />
+              <img src="/assets/images/clinic-storytelling.jpg"
+                   alt="Είσοδος ιατρείου με θέα προς το εξεταστήριο"
+                   width="1200" height="817"
+                   loading="lazy" decoding="async" />
+            </picture>
           </li>
           <li class="contact-strip__item">
-            <img src="/assets/images/clinic-exam.jpg"
-                 alt="Εξεταστήριο — υπερηχοτομογράφος Mindray σε λειτουργία, σε εξέλιξη υπερηχογράφημα θυρεοειδούς"
-                 width="675" height="900"
-                 loading="lazy" decoding="async" />
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/images/clinic-exam-400.webp 400w,
+                              /assets/images/clinic-exam-675.webp 675w"
+                      sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 32px), 263px" />
+              <img src="/assets/images/clinic-exam.jpg"
+                   alt="Εξεταστήριο — υπερηχοτομογράφος Mindray σε λειτουργία, σε εξέλιξη υπερηχογράφημα θυρεοειδούς"
+                   width="675" height="900"
+                   loading="lazy" decoding="async" />
+            </picture>
           </li>
           <li class="contact-strip__item">
-            <img src="/assets/images/clinic-study.jpg"
-                 alt="Γραφείο ιατρού — βιβλιοθήκη με ιατρικά συγγράμματα και τοίχος με τίτλους ειδίκευσης και μετεκπαίδευσης"
-                 width="1200" height="817"
-                 loading="lazy" decoding="async" />
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/images/clinic-study-400.webp 400w,
+                              /assets/images/clinic-study-800.webp 800w,
+                              /assets/images/clinic-study-1200.webp 1200w"
+                      sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 32px), 263px" />
+              <img src="/assets/images/clinic-study.jpg"
+                   alt="Γραφείο ιατρού — βιβλιοθήκη με ιατρικά συγγράμματα και τοίχος με τίτλους ειδίκευσης και μετεκπαίδευσης"
+                   width="1200" height="817"
+                   loading="lazy" decoding="async" />
+            </picture>
           </li>
           <li class="contact-strip__item">
-            <img src="/assets/images/clinic-waiting.jpg"
-                 alt="Χώρος αναμονής — καναπές, φυτό, διακριτικός φωτισμός"
-                 width="1200" height="817"
-                 loading="lazy" decoding="async" />
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/images/clinic-waiting-400.webp 400w,
+                              /assets/images/clinic-waiting-800.webp 800w,
+                              /assets/images/clinic-waiting-1200.webp 1200w"
+                      sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 32px), 263px" />
+              <img src="/assets/images/clinic-waiting.jpg"
+                   alt="Χώρος αναμονής — καναπές, φυτό, διακριτικός φωτισμός"
+                   width="1200" height="817"
+                   loading="lazy" decoding="async" />
+            </picture>
           </li>
         </ul>
       </div>

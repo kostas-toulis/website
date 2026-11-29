@@ -24,11 +24,8 @@
 
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4-500-greek.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-400-greek.woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/fonts.min.css" />
-  <link rel="stylesheet" href="/assets/css/tokens.min.css" />
-  <link rel="stylesheet" href="/assets/css/globals.min.css" />
+  <link rel="stylesheet" href="/assets/css/site.min.css" />
   <script src="/assets/js/nav.js" defer></script>
-  <link rel="stylesheet" href="/assets/css/components.min.css" />
   <style>body { background: var(--bg-editor); }</style>
 </head>
 <body>
@@ -95,11 +92,18 @@
 
         <aside class="bio-portrait">
           <div class="bio-portrait__card">
-            <img class="bio-portrait__image"
-                 src="/assets/images/portrait.jpg"
-                 alt="Πορτραίτο του Dr. Κωνσταντίνου Α. Τουλή στο ιατρείο"
-                 width="1200" height="1500"
-                 loading="lazy" decoding="async" />
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/images/portrait-480.webp 480w,
+                              /assets/images/portrait-800.webp 800w,
+                              /assets/images/portrait-1200.webp 1200w"
+                      sizes="(max-width: 468px) calc(100vw - 48px), (max-width: 900px) 420px, (max-width: 1280px) 43vw, 535px" />
+              <img class="bio-portrait__image"
+                   src="/assets/images/portrait.jpg"
+                   alt="Πορτραίτο του Dr. Κωνσταντίνου Α. Τουλή στο ιατρείο"
+                   width="1200" height="1500"
+                   fetchpriority="high" />
+            </picture>
             <div class="bio-portrait__meta">
               <p class="bio-portrait__name serif">Dr. Κωνσταντίνος Α. Τουλής</p>
               <p class="bio-portrait__sub">Ενδοκρινολόγος · Διαβητολόγος</p>
