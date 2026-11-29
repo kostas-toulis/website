@@ -50,7 +50,14 @@
           "@type": "Person",
           "@id": "https://www.toulis.gr/#person",
           "name": "Dr. Κωνσταντίνος Α. Τουλής",
-          "alternateName": "Konstantinos A. Toulis",
+          "givenName": "Κωνσταντίνος",
+          "familyName": "Τουλής",
+          "alternateName": [
+            "Konstantinos A. Toulis",
+            "Konstantinos Toulis",
+            "Κωνσταντίνος Τουλής",
+            "Toulis KA"
+          ],
           "honorificPrefix": "Dr.",
           "honorificSuffix": "MD, MSc (Res), MSc (HCM), PhD, FACE",
           "jobTitle": "Ενδοκρινολόγος – Διαβητολόγος",
@@ -58,27 +65,110 @@
           "image": "https://www.toulis.gr/assets/images/portrait.jpg",
           "url": "https://www.toulis.gr/biography/",
           "sameAs": [
-            "https://scholar.google.com/citations?user=qf2jNAgAAAAJ"
+            "https://scholar.google.com/citations?user=qf2jNAgAAAAJ",
+            "https://www.linkedin.com/in/konstantinos-toulis-6670655/"
+          ],
+          "knowsLanguage": [
+            "el",
+            "en"
+          ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Πτυχίο Ιατρικής (MD)",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@id": "https://www.toulis.gr/#org-auth"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Ειδικότητα Ενδοκρινολογίας",
+              "credentialCategory": "Medical specialty",
+              "recognizedBy": {
+                "@type": "Hospital",
+                "name": "ΠΓΝΘ ΑΧΕΠΑ"
+              },
+              "description": "Ειδίκευση στη Μονάδα Ενδοκρινολογίας, Σακχαρώδη Διαβήτη και Μεταβολισμού, ΠΓΝΘ ΑΧΕΠΑ"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Διδάκτωρ Ιατρικής (PhD)",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@id": "https://www.toulis.gr/#org-auth"
+              },
+              "description": "Διατριβή: «Ο ρόλος των αυτοαντισωμάτων έναντι του υποδοχέα της θυρεοειδοτρόπου ορμόνης ως αιτίου καθ’ έξιν αποβολών στις γυναίκες με θυρεοειδίτιδα Hashimoto»"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Μεταπτυχιακό Δίπλωμα Εξειδίκευσης στην Ιατρική Ερευνητική Μεθοδολογία (MSc)",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@id": "https://www.toulis.gr/#org-auth"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Μεταπτυχιακό Δίπλωμα Εξειδίκευσης στη Διοίκηση Μονάδων Υγείας (MSc)",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@id": "https://www.toulis.gr/#org-eap"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Fellow of the American College of Endocrinology (FACE)",
+              "credentialCategory": "Fellowship",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "American College of Endocrinology"
+              }
+            }
           ],
           "alumniOf": [
             {
               "@type": "CollegeOrUniversity",
-              "name": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης"
+              "@id": "https://www.toulis.gr/#org-auth",
+              "name": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (ΑΠΘ)",
+              "alternateName": "Aristotle University of Thessaloniki",
+              "url": "https://www.auth.gr/"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "@id": "https://www.toulis.gr/#org-ssas",
+              "name": "Στρατιωτική Σχολή Αξιωματικών Σωμάτων (ΣΣΑΣ)",
+              "alternateName": "Military Academy of Officer Corps"
             },
             {
               "@type": "CollegeOrUniversity",
-              "name": "University of Birmingham"
+              "@id": "https://www.toulis.gr/#org-uob",
+              "name": "University of Birmingham",
+              "url": "https://www.birmingham.ac.uk/"
             },
             {
               "@type": "CollegeOrUniversity",
-              "name": "Ελληνικό Ανοικτό Πανεπιστήμιο"
+              "@id": "https://www.toulis.gr/#org-eap",
+              "name": "Ελληνικό Ανοικτό Πανεπιστήμιο (ΕΑΠ)",
+              "alternateName": "Hellenic Open University",
+              "url": "https://www.eap.gr/"
             }
           ],
-          "worksFor": {
-            "@type": "MedicalOrganization",
-            "@id": "https://www.toulis.gr/#practice",
-            "name": "Dr. Κωνσταντίνος Α. Τουλής",
-            "url": "https://www.toulis.gr/"
+          "worksFor": [
+            {
+              "@id": "https://www.toulis.gr/#practice"
+            },
+            {
+              "@type": "Hospital",
+              "name": "424 Γενικό Στρατιωτικό Νοσοκομείο Εκπαίδευσης (424 ΓΣΝΕ)"
+            }
+          ],
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Institute of Applied Health Research, University of Birmingham",
+            "parentOrganization": {
+              "@id": "https://www.toulis.gr/#org-uob"
+            }
           },
           "knowsAbout": [
             "Ενδοκρινολογία",
@@ -115,6 +205,120 @@
             "item": "https://www.toulis.gr/biography/"
           }
         ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-36056476",
+        "headline": "Sodium-glucose cotransporter-2 inhibitors and the risk of gout in patients with type 2 diabetes mellitus: a propensity-score-matched, new-user design study with an active comparator using the IQVIA Medical Research Data UK database",
+        "datePublished": "2023",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Diabetes, Obesity & Metabolism"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "36056476"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/36056476/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-31481394",
+        "headline": "Thyroid replacement therapy, thyroid stimulating hormone concentrations, and long term health outcomes in patients with hypothyroidism: longitudinal study",
+        "datePublished": "2019",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "BMJ"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "31481394"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/31481394/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-28911506",
+        "headline": "All-cause mortality in patients with diabetes under treatment with dapagliflozin: a population-based, open-cohort study in The Health Improvement Network database",
+        "datePublished": "2017",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Journal of Clinical Endocrinology & Metabolism"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "28911506"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/28911506/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-28323967",
+        "headline": "Metabolically healthy obese and incident cardiovascular disease events among 3.5 million men and women",
+        "datePublished": "2017",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Journal of the American College of Cardiology"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "28323967"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/28323967/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-24449677",
+        "headline": "Maternal subclinical hypothyroidism and gestational diabetes mellitus: a meta-analysis",
+        "datePublished": "2014",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Endocrine Practice"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "24449677"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/24449677/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://www.toulis.gr/biography/#pmid-19955261",
+        "headline": "Risk of spontaneous miscarriage in euthyroid women with thyroid autoimmunity undergoing IVF: a meta-analysis",
+        "datePublished": "2010",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "European Journal of Endocrinology"
+        },
+        "author": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "PMID",
+          "value": "19955261"
+        },
+        "sameAs": "https://pubmed.ncbi.nlm.nih.gov/19955261/"
       }
     ]
   }

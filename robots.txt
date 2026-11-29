@@ -1,8 +1,40 @@
 # robots.txt for toulis.gr
-# Allow all search engines to crawl the entire site
+#
+# Policy: the whole site is open to search engines and to AI search /
+# citation assistants, so that the practice can be found and cited
+# accurately. Only Bytespider (bulk crawler, no search or citation
+# benefit for patients in Greece) is refused.
+#
+# Note: a crawler that matches a named group below follows that group
+# only, not the wildcard group.
 
+# --- AI search and citation agents (fetch pages to answer and cite) ---
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# --- AI model / product-use control tokens (allowed on purpose) ---
+# Google-Extended and Applebot-Extended do not crawl; they only tell
+# Google and Apple whether crawled pages may be used for Gemini and
+# Apple Intelligence. GPTBot, ClaudeBot and CCBot feed the models'
+# general knowledge of the practice.
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+Allow: /
+
+# --- Refused ---
+User-agent: Bytespider
+Disallow: /
+
+# --- Everyone else, including Googlebot, Bingbot and Applebot ---
 User-agent: *
 Allow: /
 
-# Sitemap location
 Sitemap: https://www.toulis.gr/sitemap.xml

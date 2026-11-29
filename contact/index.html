@@ -66,13 +66,18 @@
         ],
         "availableService": [
           {
-            "@type": "MedicalTest",
-            "name": "Υπερηχογράφημα θυρεοειδούς"
+            "@type": "ImagingTest",
+            "name": "Υπερηχογράφημα θυρεοειδούς",
+            "imagingTechnique": "https://schema.org/Ultrasound",
+            "bodyLocation": "Θυρεοειδής αδένας",
+            "url": "https://www.toulis.gr/services/#thyroid"
           },
           {
             "@type": "MedicalProcedure",
             "name": "Παρακέντηση θυρεοειδούς δια λεπτής βελόνης (FNA)",
-            "url": "https://www.toulis.gr/resources/parakentisi-thyroeidous/"
+            "url": "https://www.toulis.gr/resources/parakentisi-thyroeidous/",
+            "procedureType": "https://schema.org/PercutaneousProcedure",
+            "bodyLocation": "Θυρεοειδής αδένας"
           },
           {
             "@type": "MedicalTherapy",
@@ -135,7 +140,17 @@
             "opens": "16:00",
             "closes": "20:30"
           }
-        ]
+        ],
+        "knowsLanguage": [
+          "el",
+          "en"
+        ],
+        "founder": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "employee": {
+          "@id": "https://www.toulis.gr/#person"
+        }
       },
       {
         "@type": "BreadcrumbList",

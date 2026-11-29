@@ -40,94 +40,254 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Physician",
-    "@id": "https://www.toulis.gr/#practice",
-    "name": "Dr. Κωνσταντίνος Α. Τουλής",
-    "alternateName": [
-      "Konstantinos A. Toulis",
-      "Dr. Κ.Α. Τουλής - Ενδοκρινολογία"
-    ],
-    "medicalSpecialty": "https://schema.org/Endocrine",
-    "knowsAbout": [
-      "Ενδοκρινολογία",
-      "Σακχαρώδης Διαβήτης",
-      "Μεταβολισμός",
-      "Παθήσεις θυρεοειδούς",
-      "Υπερηχογράφημα θυρεοειδούς",
-      "Παρακέντηση θυρεοειδούς (FNA)",
-      "Οστεοπόρωση",
-      "Σύνδρομο πολυκυστικών ωοθηκών (PCOS)"
-    ],
-    "availableService": [
+    "@graph": [
       {
-        "@type": "MedicalTest",
-        "name": "Υπερηχογράφημα θυρεοειδούς"
-      },
-      {
-        "@type": "MedicalProcedure",
-        "name": "Παρακέντηση θυρεοειδούς δια λεπτής βελόνης (FNA)",
-        "url": "https://www.toulis.gr/resources/parakentisi-thyroeidous/"
-      },
-      {
-        "@type": "MedicalTherapy",
-        "name": "Αντιμετώπιση παθήσεων θυρεοειδούς",
-        "url": "https://www.toulis.gr/services/#thyroid"
-      },
-      {
-        "@type": "MedicalTherapy",
-        "name": "Αντιμετώπιση σακχαρώδους διαβήτη & μεταβολικών διαταραχών",
-        "url": "https://www.toulis.gr/services/#diabetes"
-      },
-      {
-        "@type": "MedicalTherapy",
-        "name": "Ενδοκρινολογία αναπαραγωγής & PCOS",
-        "url": "https://www.toulis.gr/services/#reproductive"
-      },
-      {
-        "@type": "MedicalTherapy",
-        "name": "Αντιμετώπιση οστεοπόρωσης & μεταβολικών νοσημάτων οστών",
-        "url": "https://www.toulis.gr/services/#bones-pituitary"
-      }
-    ],
-    "image": [
-      "https://www.toulis.gr/assets/images/portrait.jpg",
-      "https://www.toulis.gr/assets/images/clinic-office.jpg"
-    ],
-    "url": "https://www.toulis.gr/",
-    "telephone": "+30-2310-222799",
-    "email": "info@toulis.gr",
-    "isAcceptingNewPatients": true,
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Μητροπόλεως 73",
-      "addressLocality": "Θεσσαλονίκη",
-      "postalCode": "546 22",
-      "addressCountry": "GR"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 40.6310625,
-      "longitude": 22.9445103
-    },
-    "hasMap": "https://www.google.com/maps?cid=5587538242344689025",
-    "sameAs": [
-      "https://www.google.com/maps?cid=5587538242344689025"
-    ],
-    "areaServed": {
-      "@type": "City",
-      "name": "Θεσσαλονίκη"
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Thursday",
-          "Friday"
+        "@type": "Physician",
+        "@id": "https://www.toulis.gr/#practice",
+        "name": "Dr. Κωνσταντίνος Α. Τουλής",
+        "alternateName": [
+          "Konstantinos A. Toulis",
+          "Dr. Κ.Α. Τουλής - Ενδοκρινολογία"
         ],
-        "opens": "16:00",
-        "closes": "20:30"
+        "medicalSpecialty": "https://schema.org/Endocrine",
+        "knowsAbout": [
+          "Ενδοκρινολογία",
+          "Σακχαρώδης Διαβήτης",
+          "Μεταβολισμός",
+          "Παθήσεις θυρεοειδούς",
+          "Υπερηχογράφημα θυρεοειδούς",
+          "Παρακέντηση θυρεοειδούς (FNA)",
+          "Οστεοπόρωση",
+          "Σύνδρομο πολυκυστικών ωοθηκών (PCOS)"
+        ],
+        "availableService": [
+          {
+            "@type": "ImagingTest",
+            "name": "Υπερηχογράφημα θυρεοειδούς",
+            "imagingTechnique": "https://schema.org/Ultrasound",
+            "bodyLocation": "Θυρεοειδής αδένας",
+            "url": "https://www.toulis.gr/services/#thyroid"
+          },
+          {
+            "@type": "MedicalProcedure",
+            "name": "Παρακέντηση θυρεοειδούς δια λεπτής βελόνης (FNA)",
+            "url": "https://www.toulis.gr/resources/parakentisi-thyroeidous/",
+            "procedureType": "https://schema.org/PercutaneousProcedure",
+            "bodyLocation": "Θυρεοειδής αδένας"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Αντιμετώπιση παθήσεων θυρεοειδούς",
+            "url": "https://www.toulis.gr/services/#thyroid"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Αντιμετώπιση σακχαρώδους διαβήτη & μεταβολικών διαταραχών",
+            "url": "https://www.toulis.gr/services/#diabetes"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Ενδοκρινολογία αναπαραγωγής & PCOS",
+            "url": "https://www.toulis.gr/services/#reproductive"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Αντιμετώπιση οστεοπόρωσης & μεταβολικών νοσημάτων οστών",
+            "url": "https://www.toulis.gr/services/#bones-pituitary"
+          }
+        ],
+        "image": [
+          "https://www.toulis.gr/assets/images/portrait.jpg",
+          "https://www.toulis.gr/assets/images/clinic-office.jpg"
+        ],
+        "url": "https://www.toulis.gr/",
+        "telephone": "+30-2310-222799",
+        "email": "info@toulis.gr",
+        "isAcceptingNewPatients": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Μητροπόλεως 73",
+          "addressLocality": "Θεσσαλονίκη",
+          "postalCode": "546 22",
+          "addressCountry": "GR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.6310625,
+          "longitude": 22.9445103
+        },
+        "hasMap": "https://www.google.com/maps?cid=5587538242344689025",
+        "sameAs": [
+          "https://www.google.com/maps?cid=5587538242344689025"
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "Θεσσαλονίκη"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "16:00",
+            "closes": "20:30"
+          }
+        ],
+        "knowsLanguage": [
+          "el",
+          "en"
+        ],
+        "founder": {
+          "@id": "https://www.toulis.gr/#person"
+        },
+        "employee": {
+          "@id": "https://www.toulis.gr/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.toulis.gr/#person",
+        "name": "Dr. Κωνσταντίνος Α. Τουλής",
+        "givenName": "Κωνσταντίνος",
+        "familyName": "Τουλής",
+        "alternateName": [
+          "Konstantinos A. Toulis",
+          "Konstantinos Toulis",
+          "Κωνσταντίνος Τουλής",
+          "Toulis KA"
+        ],
+        "honorificPrefix": "Dr.",
+        "honorificSuffix": "MD, MSc (Res), MSc (HCM), PhD, FACE",
+        "jobTitle": "Ενδοκρινολόγος – Διαβητολόγος",
+        "description": "Ενδοκρινολόγος – Διαβητολόγος στη Θεσσαλονίκη, Διδάκτωρ Ιατρικής ΑΠΘ (PhD) και Fellow of the American College of Endocrinology (FACE).",
+        "image": "https://www.toulis.gr/assets/images/portrait.jpg",
+        "url": "https://www.toulis.gr/biography/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=qf2jNAgAAAAJ",
+          "https://www.linkedin.com/in/konstantinos-toulis-6670655/"
+        ],
+        "knowsLanguage": [
+          "el",
+          "en"
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Πτυχίο Ιατρικής (MD)",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@id": "https://www.toulis.gr/#org-auth"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Ειδικότητα Ενδοκρινολογίας",
+            "credentialCategory": "Medical specialty",
+            "recognizedBy": {
+              "@type": "Hospital",
+              "name": "ΠΓΝΘ ΑΧΕΠΑ"
+            },
+            "description": "Ειδίκευση στη Μονάδα Ενδοκρινολογίας, Σακχαρώδη Διαβήτη και Μεταβολισμού, ΠΓΝΘ ΑΧΕΠΑ"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Διδάκτωρ Ιατρικής (PhD)",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@id": "https://www.toulis.gr/#org-auth"
+            },
+            "description": "Διατριβή: «Ο ρόλος των αυτοαντισωμάτων έναντι του υποδοχέα της θυρεοειδοτρόπου ορμόνης ως αιτίου καθ’ έξιν αποβολών στις γυναίκες με θυρεοειδίτιδα Hashimoto»"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Μεταπτυχιακό Δίπλωμα Εξειδίκευσης στην Ιατρική Ερευνητική Μεθοδολογία (MSc)",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@id": "https://www.toulis.gr/#org-auth"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Μεταπτυχιακό Δίπλωμα Εξειδίκευσης στη Διοίκηση Μονάδων Υγείας (MSc)",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@id": "https://www.toulis.gr/#org-eap"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Fellow of the American College of Endocrinology (FACE)",
+            "credentialCategory": "Fellowship",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "American College of Endocrinology"
+            }
+          }
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.toulis.gr/#org-auth",
+            "name": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (ΑΠΘ)",
+            "alternateName": "Aristotle University of Thessaloniki",
+            "url": "https://www.auth.gr/"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "@id": "https://www.toulis.gr/#org-ssas",
+            "name": "Στρατιωτική Σχολή Αξιωματικών Σωμάτων (ΣΣΑΣ)",
+            "alternateName": "Military Academy of Officer Corps"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.toulis.gr/#org-uob",
+            "name": "University of Birmingham",
+            "url": "https://www.birmingham.ac.uk/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.toulis.gr/#org-eap",
+            "name": "Ελληνικό Ανοικτό Πανεπιστήμιο (ΕΑΠ)",
+            "alternateName": "Hellenic Open University",
+            "url": "https://www.eap.gr/"
+          }
+        ],
+        "worksFor": [
+          {
+            "@id": "https://www.toulis.gr/#practice"
+          },
+          {
+            "@type": "Hospital",
+            "name": "424 Γενικό Στρατιωτικό Νοσοκομείο Εκπαίδευσης (424 ΓΣΝΕ)"
+          }
+        ],
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Institute of Applied Health Research, University of Birmingham",
+          "parentOrganization": {
+            "@id": "https://www.toulis.gr/#org-uob"
+          }
+        },
+        "knowsAbout": [
+          "Ενδοκρινολογία",
+          "Σακχαρώδης Διαβήτης",
+          "Μεταβολισμός",
+          "Παθήσεις θυρεοειδούς",
+          "Οστεοπόρωση",
+          "Σύνδρομο πολυκυστικών ωοθηκών (PCOS)"
+        ],
+        "award": [
+          "Future Leaders in Clinical Diabetology (EFSD, 2020–2022)",
+          "Early Investigator Award (Endocrine Society, 2017)",
+          "ENDO-ESE International Endocrine Scholarship (ESE, 2016)",
+          "Young Investigator Award (ASBMR, 2013)",
+          "Preceptorship on Metabolic Bone Disease (Columbia University College of Physicians and Surgeons, 2011)",
+          "Υποτροφία Αριστείας ΑΠΘ (2010)"
+        ]
       }
     ]
   }
