@@ -141,6 +141,24 @@
           "el",
           "en"
         ],
+        "paymentAccepted": "Cash, Credit Card, Debit Card, IRIS",
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "Κλείστε ραντεβού online",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://appointment-booking.pages.dev",
+            "inLanguage": "el",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "Reservation",
+            "name": "Ραντεβού στο ιατρείο"
+          }
+        },
         "founder": {
           "@id": "https://www.toulis.gr/#person"
         },

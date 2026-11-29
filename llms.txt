@@ -2,7 +2,7 @@
 
 > Ιδιωτικό ιατρείο στο κέντρο της Θεσσαλονίκης — εξειδικευμένη, τεκμηριωμένη ενδοκρινολογική φροντίδα για θυρεοειδή, διαβήτη, υπερβάλλον σωματικό βάρος και ορμονικές διαταραχές.
 
-English summary: Dr. Konstantinos A. Toulis is an endocrinologist and diabetologist with a private practice in central Thessaloniki, Greece (Mitropoleos 73). The website is in Greek. For services, hours and booking, the pages linked below are the authoritative source.
+English summary: Dr. Konstantinos A. Toulis is an endocrinologist and diabetologist with a private practice in central Thessaloniki, Greece (Mitropoleos 73). Consultations are available in Greek and English. The website is in Greek. For services, hours and booking, the pages linked below are the authoritative source.
 
 ## Ιατρείο
 
@@ -11,6 +11,8 @@ English summary: Dr. Konstantinos A. Toulis is an endocrinologist and diabetolog
 - Τηλέφωνο: 2310 222 799 (+30 2310 222 799)
 - Email: info@toulis.gr
 - Online ραντεβού: https://appointment-booking.pages.dev
+- Γλώσσες επικοινωνίας: Ελληνικά, Αγγλικά
+- Τρόποι πληρωμής: μετρητά, κάρτα / POS, IRIS
 - [Ιατρείο & πώς θα έρθετε](https://www.toulis.gr/contact/): διεύθυνση, χάρτης, ωράριο, online ραντεβού
 
 ## Ιατρός
